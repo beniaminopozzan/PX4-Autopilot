@@ -20,4 +20,4 @@ float32 tas_innov_var # [(m/s)^2] True airspeed innovation variance
 float32 beta_innov # [rad] Sideslip measurement innovation
 float32 beta_innov_var # [rad^2] Sideslip measurement innovation variance
 
-# TOPICS wind estimator_wind
+# TOPICS wind estimator_wind wind_groundtruth

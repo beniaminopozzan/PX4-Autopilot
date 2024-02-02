@@ -48,6 +48,7 @@
 #include <drivers/device/device.h>
 #include <lib/parameters/param.h>
 #include <lib/perf/perf_counter.h>
+#include <matrix/helper_functions.hpp>
 
 #include <drivers/drv_hrt.h>
 

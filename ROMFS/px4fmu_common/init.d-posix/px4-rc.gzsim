@@ -199,3 +199,7 @@ if param compare -s SENS_EN_ARSPDSIM 1
 then
 	sensor_airspeed_sim start
 fi
+if param compare -s SENS_EN_ARFLWSIM 1
+then
+	sensor_airflow_sim start
+fi
